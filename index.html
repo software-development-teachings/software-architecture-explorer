@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Architecture Explorer | DDD - EDD - BDD Visualizer</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/context-map.css">
+  <link rel="stylesheet" href="styles/views.css">
+</head>
+<body class="dark-theme">
+  
+  <!-- Header Bar -->
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-icon">📐</span>
+      <div class="brand-text">
+        <h1>Architecture Explorer</h1>
+        <p class="subtitle">Domain-Driven Design & Context Mapping System</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="reset-view-btn" class="btn btn-outline" title="Return to Context Map">
+        🏠 Context Map
+      </button>
+    </div>
+  </header>
+
+  <!-- Interactive Breadcrumb Navigation -->
+  <nav class="breadcrumb-container" aria-label="Architecture Navigation Depth">
+    <ol id="breadcrumb-list" class="breadcrumb-list">
+      <!-- Dynamic Breadcrumbs injected by state.js -->
+    </ol>
+  </nav>
+
+  <!-- Main View Container -->
+  <main id="app-container" class="app-container">
+    <div class="view-loader">
+      <div class="spinner"></div>
+      <p>Initializing Architectural Model...</p>
+    </div>
+  </main>
+
+  <!-- Footer Information -->
+  <footer class="app-footer">
+    <p>Architecture Explorer Engine • DDD Context Map ➔ DFD ➔ Features / Events</p>
+  </footer>
+
+  <!-- Application Modules -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
